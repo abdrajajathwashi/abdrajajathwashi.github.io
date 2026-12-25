@@ -1,0 +1,963 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一传媒影视传媒官网入口_九一传媒官网_影视传媒官方入口</title>
+<meta name="description" content="九一传媒影视传媒官网入口是九一传媒官方门户，提供影视制作、内容发行、短视频孵化与艺人经纪服务，可查看入口指引、精选片单与最新动态。">
+<meta name="keywords" content="九一传媒影视传媒官网入口,九一传媒官网,影视传媒官方入口,九一传媒影视制作,九一传媒内容发行">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#4b3bd6">
+<link rel="canonical" href="https://www.jiuyi-media.example/">
+<style>
+:root{
+  --brand:#4b3bd6;
+  --brand-dark:#3327a8;
+  --brand-light:#7b5cff;
+  --brand-soft:#eceafd;
+  --accent:#e8a33d;
+  --ink:#151824;
+  --ink-soft:#3c4258;
+  --muted:#666d87;
+  --line:#e2e5f0;
+  --bg:#f5f6fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 12px 34px rgba(21,24,36,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:5.2rem}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.78;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+[hidden]{display:none !important}
+.wrap{width:min(100% - 2rem,1180px);margin-inline:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid rgba(75,59,214,.5);outline-offset:2px;border-radius:6px}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.93);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  position:relative;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:.75rem;padding:.7rem 0;
+}
+.logo{
+  display:inline-flex;align-items:center;gap:.55rem;
+  text-decoration:none;color:var(--ink);
+  font-weight:800;font-size:.96rem;letter-spacing:.01em;
+  line-height:1.2;
+}
+.logo-mark{
+  display:grid;place-items:center;flex:0 0 auto;
+  width:2.1rem;height:2.1rem;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;font-size:.8rem;font-weight:800;letter-spacing:-.02em;
+  box-shadow:0 6px 16px rgba(75,59,214,.32);
+}
+.nav-toggle{
+  font-family:inherit;font-size:.88rem;color:var(--ink);
+  border:1px solid var(--line);background:#fff;
+  border-radius:10px;padding:.42rem .8rem;cursor:pointer;
+  transition:border-color .2s,color .2s;
+}
+.nav-toggle:hover{border-color:var(--brand);color:var(--brand-dark)}
+.nav{
+  position:absolute;top:calc(100% + .45rem);left:0;right:0;
+  display:none;flex-direction:column;gap:.15rem;
+  padding:.6rem;background:#fff;
+  border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);
+}
+.nav.is-open{display:flex}
+.nav a{
+  padding:.6rem .85rem;border-radius:10px;text-decoration:none;
+  font-size:.93rem;color:var(--ink-soft);transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* ---------- Hero ---------- */
+.hero{
+  padding:2.6rem 0 3rem;
+  background:
+    radial-gradient(900px 460px at 10% -6%,rgba(123,92,255,.18),transparent 62%),
+    radial-gradient(700px 420px at 92% 6%,rgba(232,163,61,.16),transparent 60%),
+    linear-gradient(180deg,#fdfdff 0%,var(--bg) 100%);
+  overflow:hidden;
+}
+.hero-inner{display:grid;gap:2.1rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  margin:0 0 1rem;padding:.3rem .9rem;border-radius:999px;
+  background:rgba(75,59,214,.1);color:var(--brand-dark);
+  font-size:.8rem;font-weight:700;letter-spacing:.06em;
+}
+h1{
+  margin:0 0 1rem;
+  font-size:clamp(1.85rem,5.4vw,2.9rem);
+  line-height:1.26;font-weight:800;letter-spacing:-.01em;
+}
+.lead{margin:0 0 1.5rem;max-width:34rem;font-size:1.02rem;color:var(--ink-soft)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.9rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  font-family:inherit;font-size:.95rem;font-weight:600;
+  padding:.75rem 1.4rem;border-radius:999px;
+  text-decoration:none;cursor:pointer;border:1px solid transparent;
+  transition:transform .22s,box-shadow .22s,border-color .22s,color .22s,background .22s;
+}
+.btn-primary{
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;box-shadow:0 12px 26px rgba(75,59,214,.3);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(75,59,214,.38)}
+.btn-ghost{border-color:var(--line);background:#fff;color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark)}
+.hero-stats{
+  list-style:none;margin:0;padding:0;
+  display:grid;grid-template-columns:repeat(2,1fr);gap:.9rem 1.2rem;
+  max-width:32rem;
+}
+.hero-stats strong{display:block;font-size:1.4rem;font-weight:800;color:var(--brand-dark);line-height:1.3}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+.hero-art{position:relative;margin:0}
+.hero-art img{
+  width:100%;aspect-ratio:4/3;object-fit:cover;
+  border-radius:22px;box-shadow:0 24px 56px rgba(21,24,36,.2);
+}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;
+  padding:.5rem .95rem;border-radius:999px;
+  background:rgba(21,24,36,.72);color:#fff;
+  font-size:.8rem;font-weight:600;backdrop-filter:blur(6px);
+}
+
+/* ---------- Section shells ---------- */
+section{padding:2.9rem 0}
+.section-head{max-width:44rem;margin-bottom:1.9rem}
+.kicker{
+  display:block;margin:0 0 .35rem;
+  font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand);text-transform:uppercase;
+}
+.section-head h2{
+  margin:.2rem 0 .65rem;
+  font-size:clamp(1.35rem,3.3vw,1.95rem);
+  font-weight:800;line-height:1.34;letter-spacing:-.01em;
+}
+.section-head p{margin:0;color:var(--muted);font-size:.97rem}
+
+/* ---------- About ---------- */
+.about-grid{display:grid;gap:2rem}
+.about-copy p{margin:0 0 1rem;font-size:.97rem;color:var(--ink-soft)}
+.check-list{list-style:none;margin:1.3rem 0 0;padding:0;display:grid;gap:.55rem}
+.check-list li{
+  position:relative;padding-left:1.6rem;font-size:.93rem;color:var(--ink-soft);
+}
+.check-list li::before{
+  content:"";position:absolute;left:0;top:.5rem;
+  width:.7rem;height:.7rem;border-radius:3px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+}
+.about-art{margin:0}
+.about-art img{width:100%;aspect-ratio:5/4;object-fit:cover;border-radius:20px;box-shadow:var(--shadow)}
+
+/* ---------- Business ---------- */
+.biz-grid{display:grid;gap:1rem}
+.biz-card{
+  position:relative;overflow:hidden;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.biz-card::after{
+  content:"";position:absolute;left:-18%;bottom:-46%;
+  width:66%;height:130%;
+  background:radial-gradient(closest-side,rgba(75,59,214,.12),transparent);
+  opacity:0;transition:opacity .3s;pointer-events:none;
+}
+.biz-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(75,59,214,.32)}
+.biz-card:hover::after{opacity:1}
+.biz-icon{
+  display:grid;place-items:center;width:2.5rem;height:2.5rem;
+  border-radius:12px;background:var(--brand-soft);color:var(--brand-dark);
+  font-weight:800;font-size:1.05rem;margin-bottom:.85rem;
+}
+.biz-card h3{margin:0 0 .45rem;font-size:1.05rem;font-weight:800}
+.biz-card p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* ---------- Works ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.filter-btn{
+  font-family:inherit;font-size:.88rem;
+  padding:.45rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  cursor:pointer;transition:background .2s,color .2s,border-color .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(75,59,214,.25)}
+.works-grid{display:grid;gap:1.1rem}
+.work-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.work-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(75,59,214,.3)}
+.work-thumb{overflow:hidden;aspect-ratio:16/10;background:#dfe3f2}
+.work-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.work-card:hover .work-thumb img{transform:scale(1.06)}
+.work-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.76rem;font-weight:700;letter-spacing:.04em;
+  padding:.2rem .65rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);
+}
+.work-body h3{margin:0;font-size:1.05rem;font-weight:800;line-height:1.4}
+.work-body p{margin:0;font-size:.89rem;color:var(--muted);flex:1}
+.work-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:.4rem;padding-top:.8rem;border-top:1px dashed var(--line);
+}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  font-family:inherit;font-size:.85rem;
+  padding:.3rem .8rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  cursor:pointer;transition:background .2s,color .2s,border-color .2s,transform .2s;
+}
+.like-btn:hover{border-color:#f2b9c9;color:#c9486a}
+.like-btn:active{transform:scale(.96)}
+.like-btn .heart{color:#d5d9e6;transition:color .2s}
+.like-btn.is-liked{background:#ffeef3;border-color:#f6c2d2;color:#c9486a}
+.like-btn.is-liked .heart{color:#e34d76}
+.meta{font-size:.8rem;color:var(--muted)}
+@keyframes cardIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.fade-in{animation:cardIn .36s ease both}
+
+/* ---------- News ---------- */
+.news-toolbar{margin-bottom:1.15rem}
+.news-search{
+  width:100%;max-width:26rem;
+  font-family:inherit;font-size:.94rem;color:var(--ink);
+  padding:.7rem 1.05rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-search:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(75,59,214,.15)}
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.75rem}
+.news-item{
+  display:grid;gap:.35rem;padding:1.1rem 1.2rem;
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.news-item:hover{transform:translateY(-2px);box-shadow:var(--shadow);border-color:rgba(75,59,214,.32)}
+.news-item time{font-size:.8rem;font-weight:800;color:var(--brand);letter-spacing:.02em}
+.news-item h3{margin:0;font-size:1rem;font-weight:700;line-height:1.5}
+.news-item p{margin:0;font-size:.88rem;color:var(--muted)}
+.news-empty{margin:1rem 0 0;font-size:.9rem;color:var(--muted)}
+
+/* ---------- Entry (dark) ---------- */
+.entry{
+  background:
+    radial-gradient(700px 400px at 85% 0%,rgba(123,92,255,.35),transparent 62%),
+    linear-gradient(135deg,#1a1e33 0%,#28224f 100%);
+  color:#f2f3fa;
+}
+.entry .kicker{color:#b9a8ff}
+.entry .section-head h2{color:#fff}
+.entry .section-head p{color:rgba(242,243,250,.74)}
+.steps{list-style:none;margin:0 0 2rem;padding:0;display:grid;gap:.9rem;counter-reset:step}
+.steps li{
+  position:relative;padding:1.05rem 1.2rem 1.05rem 3.5rem;
+  border-radius:14px;background:rgba(255,255,255,.06);
+  border:1px solid rgba(255,255,255,.12);
+  transition:background .25s,border-color .25s,transform .25s;
+}
+.steps li:hover{background:rgba(255,255,255,.1);border-color:rgba(185,168,255,.5);transform:translateX(3px)}
+.steps li::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;left:1.15rem;top:1.05rem;
+  font-weight:800;font-size:.92rem;color:#b9a8ff;
+}
+.steps strong{display:block;font-size:.98rem;font-weight:800;margin-bottom:.2rem}
+.steps span{font-size:.88rem;color:rgba(242,243,250,.72)}
+.entry-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+.entry .btn-ghost{border-color:rgba(255,255,255,.28);background:transparent;color:#f2f3fa}
+.entry .btn-ghost:hover{border-color:#fff;color:#fff}
+.notice{
+  margin:0;padding:.9rem 1.1rem;border-radius:12px;
+  background:rgba(232,163,61,.14);
+  border:1px solid rgba(232,163,61,.4);
+  font-size:.86rem;color:#f7e0b8;
+}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.75rem;max-width:52rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .25s,box-shadow .25s}
+.faq-item:hover{border-color:rgba(75,59,214,.32);box-shadow:0 8px 22px rgba(21,24,36,.06)}
+.faq-q{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-family:inherit;font-size:.98rem;font-weight:700;text-align:left;color:var(--ink);
+  background:transparent;border:0;padding:1.05rem 1.2rem;cursor:pointer;
+}
+.faq-q::after{
+  content:"+";flex:0 0 auto;font-size:1.15rem;font-weight:700;
+  color:var(--brand);transition:transform .3s;
+}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-panel{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-panel p{margin:0;padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--muted)}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#14172a;color:rgba(242,243,250,.78);padding:2.6rem 0 1.4rem}
+.footer-grid{display:grid;gap:1.8rem}
+.footer-logo{margin:0 0 .6rem;font-size:1.05rem;font-weight:800;color:#fff;letter-spacing:.02em}
+.footer-desc{margin:0;font-size:.88rem;max-width:24rem}
+.site-footer h3{margin:0 0 .7rem;font-size:.92rem;font-weight:800;color:#fff}
+.footer-nav{display:grid;gap:.4rem}
+.footer-nav a{font-size:.88rem;text-decoration:none;color:rgba(242,243,250,.72);transition:color .2s}
+.footer-nav a:hover{color:#fff}
+.footer-contact p{margin:0 0 .35rem;font-size:.88rem}
+.footer-contact a{color:#b9a8ff;text-decoration:none}
+.footer-contact a:hover{text-decoration:underline}
+.footer-bottom{
+  margin-top:1.9rem;padding-top:1.1rem;
+  border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;color:rgba(242,243,250,.55);
+}
+
+/* ---------- Floating UI ---------- */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:70;
+  width:2.9rem;height:2.9rem;border-radius:50%;
+  display:grid;place-items:center;
+  font-family:inherit;font-size:1rem;font-weight:800;
+  color:#fff;border:0;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  box-shadow:0 12px 26px rgba(75,59,214,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .28s,transform .28s,visibility .28s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,14px);
+  z-index:80;padding:.7rem 1.25rem;border-radius:999px;
+  background:rgba(21,24,36,.92);color:#fff;font-size:.88rem;font-weight:600;
+  box-shadow:0 14px 34px rgba(21,24,36,.34);
+  opacity:0;visibility:hidden;transition:opacity .3s,transform .3s,visibility .3s;
+  pointer-events:none;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ---------- Reveal (JS-enabled only) ---------- */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsive ---------- */
+@media (min-width:768px){
+  .nav-toggle{display:none}
+  .nav{
+    position:static;display:flex;flex-direction:row;align-items:center;
+    gap:.15rem;padding:0;border:0;box-shadow:none;background:transparent;
+  }
+  .nav a{padding:.45rem .72rem;font-size:.9rem;border-radius:8px}
+  .hero{padding:3.6rem 0 4rem}
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .hero-stats li{border-left:2px solid var(--brand-soft);padding-left:.9rem}
+  .biz-grid{grid-template-columns:repeat(2,1fr)}
+  .works-grid{grid-template-columns:repeat(2,1fr)}
+  .news-list{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr}
+  section{padding:3.6rem 0}
+}
+@media (min-width:1024px){
+  body{font-size:17px}
+  .hero{padding:4.6rem 0 5rem}
+  .hero-inner{grid-template-columns:1.06fr .94fr;align-items:center;gap:3rem}
+  .about-grid{grid-template-columns:1.05fr .95fr;align-items:center;gap:3rem}
+  .biz-grid{grid-template-columns:repeat(3,1fr)}
+  .works-grid{grid-template-columns:repeat(3,1fr)}
+  .news-list{grid-template-columns:repeat(2,1fr)}
+  section{padding:4.4rem 0}
+  .section-head{margin-bottom:2.3rem}
+}
+@media (max-width:420px){
+  .logo{font-size:.84rem}
+  .logo-mark{width:1.9rem;height:1.9rem;font-size:.72rem}
+  .hero-stats{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://www.jiuyi-media.example/#org",
+      "name":"九一传媒",
+      "alternateName":"九一传媒影视传媒",
+      "url":"https://www.jiuyi-media.example/",
+      "description":"九一传媒是一家综合性影视传媒机构，业务覆盖影视制作、内容发行、短视频孵化、艺人经纪与品牌内容营销。",
+      "foundingDate":"2016",
+      "areaServed":"CN",
+      "email":"biz@jiuyi-media.example",
+      "sameAs":[
+        "https://www.jiuyi-media.example/",
+        "https://www.jiuyi-media.example/works"
+      ]
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.jiuyi-media.example/#website",
+      "url":"https://www.jiuyi-media.example/",
+      "name":"九一传媒影视传媒官网入口",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.jiuyi-media.example/#org"}
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      九一传媒影视传媒官网入口
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">菜单</button>
+    <nav class="nav" id="primary-nav" aria-label="主导航">
+      <a href="#about">关于我们</a>
+      <a href="#business">业务板块</a>
+      <a href="#works">精选片单</a>
+      <a href="#news">最新动态</a>
+      <a href="#entry">官方入口</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">官方门户 · 内容直达</p>
+        <h1>九一传媒影视传媒官网入口</h1>
+        <p class="lead">九一传媒影视传媒官网入口是九一传媒面向公众与合作伙伴的统一官方门户。通过本页可以查看权威入口指引、业务板块介绍、精选片单与近期动态，帮助创作者、品牌方与观众快速对接官方渠道。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">查看官方入口指引</a>
+          <a class="btn btn-ghost" href="#works">浏览精选片单</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>2016</strong><span>机构成立年份</span></li>
+          <li><strong>42 部</strong><span>累计参与出品</span></li>
+          <li><strong>180+</strong><span>服务合作品牌</span></li>
+          <li><strong>6 大</strong><span>核心业务板块</span></li>
+        </ul>
+      </div>
+      <figure class="hero-art">
+        <img src="https://picsum.photos/seed/jiuyi-studio-01/900/680" width="900" height="680" alt="九一传媒影视制作基地内景，剧组正在进行灯光与机位调试" loading="eager">
+        <figcaption class="hero-badge">成都制作基地 · 2026 开放日</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" class="reveal">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <p class="kicker">关于九一传媒</p>
+        <h2>从内容出发的综合影视传媒机构</h2>
+        <p>九一传媒成立于 2016 年，总部位于成都，在杭州与横店设有制作协作基地。机构以影视内容为核心，业务覆盖剧本开发、拍摄制作、版权发行、短视频孵化、艺人经纪与品牌内容营销，形成从创意到落地的完整链路。</p>
+        <p>九年间，九一传媒累计参与出品院线电影与网络剧 42 部，承制品牌短片与微短剧超过 300 条，服务合作品牌 180 余家。团队坚持“内容先立、渠道后通”的做法，在项目立项阶段就把发行路径与受众画像写进方案，让每一部作品都能找到合适的播出窗口。</p>
+        <p>对于希望确认官方渠道的用户，九一传媒影视传媒官网入口始终是唯一发布源。入口变动、业务调整与合作公告，都会在本页第一时间同步更新，建议收藏以便核对。</p>
+        <ul class="check-list">
+          <li>剧本开发与项目孵化，配备驻组编剧与策划</li>
+          <li>全流程拍摄制作与后期统筹，覆盖调色与混音</li>
+          <li>版权发行与海外渠道对接，长视频平台与卫视同步</li>
+          <li>短视频内容矩阵与直播支持，从策划到复盘一体化</li>
+        </ul>
+      </div>
+      <figure class="about-art">
+        <img src="https://picsum.photos/seed/jiuyi-team-02/880/700" width="880" height="700" alt="九一传媒项目会议现场，策划团队正在讨论剧集发行方案" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="business" class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">业务板块</p>
+        <h2>六大板块支撑内容生产与商业落地</h2>
+        <p>九一传媒把影视工业的标准化流程拆成可组合的服务模块，无论是长片项目、短剧承制还是品牌内容营销，都能找到对应的执行团队与预算区间。</p>
+      </div>
+      <div class="biz-grid">
+        <article class="biz-card">
+          <span class="biz-icon" aria-hidden="true">影</span>
+          <h3>影视制作</h3>
+          <p>院线电影、网络剧与微短剧的剧本开发、驻组摄制与后期统筹，覆盖从分镜到调色的完整流程。</p>
+        </article>
+        <article class="biz-card">
+          <span class="biz-icon" aria-hidden="true">发</span>
+          <h3>内容发行</h3>
+          <p>版权分销、平台版权采购对接与海外发行代理，覆盖长视频平台、卫视与院线三条渠道。</p>
+        </article>
+        <article class="biz-card">
+          <span class="biz-icon" aria-hidden="true">短</span>
+          <h3>短视频孵化</h3>
+          <p>账号矩阵搭建、内容策划与直播电商支持，帮助品牌完成从内容种草到转化承接的完整链路。</p>
+        </article>
+        <article class="biz-card">
+          <span class="biz-icon" aria-hidden="true">星</span>
+          <h3>艺人经纪</h3>
+          <p>新人培训、形象包装与通告对接，建立演员、主持人、内容达人三类人才储备库。</p>
+        </article>
+        <article class="biz-card">
+          <span class="biz-icon" aria-hidden="true">营</span>
+          <h3>品牌营销</h3>
+          <p>定制短片、剧情植入与品牌内容共创，提供从创意提案到投放复盘的一站式服务。</p>
+        </article>
+        <article class="biz-card">
+          <span class="biz-icon" aria-hidden="true">制</span>
+          <h3>制作服务</h3>
+          <p>摄影器材租赁、场景搭建与后期调色，成都与横店两处合作基地常年对外开放档期。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">精选片单</p>
+        <h2>九一传媒近年作品与在制项目</h2>
+        <p>以下片单按类型筛选，点击标签即可切换。喜欢某部作品可以点一下右侧的心形按钮，计数会实时更新。</p>
+      </div>
+      <div class="filters" role="tablist" aria-label="作品类型筛选">
+        <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">全部</button>
+        <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="film">院线电影</button>
+        <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="series">网络剧</button>
+        <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="doc">纪录片</button>
+        <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="short">微短剧</button>
+      </div>
+      <div class="works-grid" id="worksGrid">
+        <article class="work-card" data-tag="film">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/jiuyi-work-1/640/420" width="640" height="420" alt="院线电影《长夜将明》拍摄现场，矿区夜戏的灯光布置" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="tag">院线电影</span>
+            <h3>《长夜将明》</h3>
+            <p>一部关于矿区转型的现实题材影片，九一传媒担纲出品与现场制片，2026 年完成全部摄制。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为《长夜将明》点赞">
+                <span class="heart" aria-hidden="true">♥</span><span class="like-count">328</span>
+              </button>
+              <span class="meta">2026 · 已上映</span>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-tag="series">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/jiuyi-work-2/640/420" width="640" height="420" alt="网络剧《回声计划》录音棚现场，声音采集师正在调试设备" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="tag">网络剧</span>
+            <h3>《回声计划》</h3>
+            <p>12 集城市声音叙事剧集，以声音采集师的视角展开，后期制作由九一传媒团队独立完成。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为《回声计划》点赞">
+                <span class="heart" aria-hidden="true">♥</span><span class="like-count">512</span>
+              </button>
+              <span class="meta">2026 · 待播出</span>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-tag="doc">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/jiuyi-work-3/640/420" width="640" height="420" alt="纪录片《山城叙事》中的老街手艺人工作场景" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="tag">纪录片</span>
+            <h3>《山城叙事》</h3>
+            <p>跟随三组手艺人记录老街区的日常，九一传媒承担制片与发行，入选多个影像展映单元。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为《山城叙事》点赞">
+                <span class="heart" aria-hidden="true">♥</span><span class="like-count">246</span>
+              </button>
+              <span class="meta">2025 · 展映中</span>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-tag="short">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/jiuyi-work-4/640/420" width="640" height="420" alt="微短剧《一公里之内》拍摄场景，社区便利店的夜间镜头" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="tag">微短剧</span>
+            <h3>《一公里之内》</h3>
+            <p>单集 3 分钟，围绕社区便利店的十个夜晚展开，上线后累计播放量突破一亿。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为《一公里之内》点赞">
+                <span class="heart" aria-hidden="true">♥</span><span class="like-count">874</span>
+              </button>
+              <span class="meta">2026 · 热播中</span>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-tag="film">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/jiuyi-work-5/640/420" width="640" height="420" alt="院线电影《风起橡林》取景地，林场护林员的巡视路线" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="tag">院线电影</span>
+            <h3>《风起橡林》</h3>
+            <p>以林场护林员为主线，2026 年进入拍摄筹备阶段，九一传媒负责选角与场景协调。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为《风起橡林》点赞">
+                <span class="heart" aria-hidden="true">♥</span><span class="like-count">193</span>
+              </button>
+              <span class="meta">2026 · 筹备中</span>
+            </div>
+          </div>
+        </article>
+        <article class="work-card" data-tag="doc">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/jiuyi-work-6/640/420" width="640" height="420" alt="纪录片《一个人在岛上》拍摄现场，海岛邮递员与船只" loading="lazy">
+          </div>
+          <div class="work-body">
+            <span class="tag">纪录片</span>
+            <h3>《一个人在岛上》</h3>
+            <p>记录海岛邮递员的日常，由九一传媒青年导演扶持计划支持完成，全片零旁白。</p>
+            <div class="work-foot">
+              <button class="like-btn" type="button" aria-pressed="false" aria-label="为《一个人在岛上》点赞">
+                <span class="heart" aria-hidden="true">♥</span><span class="like-count">157</span>
+              </button>
+              <span class="meta">2025 · 已完成</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">最新动态</p>
+        <h2>项目进展与官方公告</h2>
+        <p>所有与入口、合作、片单相关的变动，都会在这里同步发布。输入关键词可以快速筛选动态内容。</p>
+      </div>
+      <div class="news-toolbar">
+        <input class="news-search" id="newsSearch" type="search" placeholder="搜索动态，例如：发行、短剧、扶持计划" aria-label="搜索最新动态">
+      </div>
+      <ul class="news-list" id="newsList">
+        <li class="news-item">
+          <time datetime="2026-12-18">2026-12-18</time>
+          <h3>九一传媒官网入口完成年度改版，入口指引与业务导航同步上线</h3>
+          <p>新版页面重新梳理了业务板块与片单结构，合作伙伴可在同一页面完成注册、提案与对接人查询。</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-11-06">2026-11-06</time>
+          <h3>青年导演扶持计划第三期启动，面向全国征集长片提案</h3>
+          <p>本期扶持名额 6 个，入选项目将获得前期开发资金、驻组制片支持与发行渠道对接。</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-10-21">2026-10-21</time>
+          <h3>《回声计划》完成全部后期制作，进入平台审片阶段</h3>
+          <p>剧集共 12 集，声音设计与混音均在成都制作基地完成，预计 2027 年上半年与观众见面。</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-09-15">2026-09-15</time>
+          <h3>微短剧《一公里之内》累计播放量突破一亿</h3>
+          <p>该剧单集三分钟，以社区便利店为叙事场景，成为九一传媒短视频孵化板块的年度代表作品。</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-08-30">2026-08-30</time>
+          <h3>九一传媒与三家省级融媒体中心达成内容合作协议</h3>
+          <p>合作内容涵盖纪录片联合制作、地方题材短剧开发与内容发行渠道共享。</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-07-12">2026-07-12</time>
+          <h3>艺人经纪部完成新一轮签约，新增 8 位青年演员</h3>
+          <p>新签约演员将进入为期半年的表演与镜头训练营，并参与公司后续剧集项目。</p>
+        </li>
+        <li class="news-item">
+          <time datetime="2026-06-05">2026-06-05</time>
+          <h3>成都制作基地开放日吸引 200 余名影视从业者参与</h3>
+          <p>开放日展示了虚拟拍摄棚、调色机房与后期混音工位，并公布了下一年度的档期安排。</p>
+        </li>
+      </ul>
+      <p class="news-empty" id="newsEmpty" hidden>没有匹配的动态内容，可以试试「发行」「短剧」「扶持计划」等关键词。</p>
+    </div>
+  </section>
+
+  <section id="entry" class="entry reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">官方入口指引</p>
+        <h2>认准官方入口，四步完成对接</h2>
+        <p>为避免误入仿冒页面，建议按以下步骤核对域名与通道。官方不会通过非本页渠道索要验证码或付款信息。</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <strong>核对域名</strong>
+          <span>访问前先确认地址栏域名与本页公布的信息一致，警惕拼写相近的第三方页面。</span>
+        </li>
+        <li>
+          <strong>进入主入口</strong>
+          <span>从本页提供的链接进入官方首页，即可看到业务导航、片单与公告发布区。</span>
+        </li>
+        <li>
+          <strong>注册或登录</strong>
+          <span>合作伙伴选择商务注册，创作者可提交项目提案，观众可查看片单与最新动态。</span>
+        </li>
+        <li>
+          <strong>联系对接人</strong>
+          <span>信息填写完成后系统会分配对应的商务或项目对接人，一般两个工作日内回复。</span>
+        </li>
+      </ol>
+      <div class="entry-cta">
+        <button class="btn btn-primary" type="button" id="copyLink">复制官方入口链接</button>
+        <a class="btn btn-ghost" href="#faq">查看常见问题</a>
+      </div>
+      <p class="notice">提示：如遇索要验证码、要求先行转账或诱导下载安装包的页面，均非官方渠道，请立即停止操作并通过本页联系方式反馈。</p>
+    </div>
+  </section>
+
+  <section id="faq" class="reveal">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">常见问题</p>
+        <h2>关于入口、合作与投稿的解答</h2>
+        <p>点击问题即可展开答案，再次点击收起。仍有疑问可通过页脚邮箱联系商务团队。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">九一传媒影视传媒官网入口在哪里查看最准确？</button>
+          <div class="faq-panel"><p>最准确的入口信息始终在本页公布。入口如有调整，会提前在“最新动态”栏目发布说明，建议收藏本页以便随时核对。切勿轻信来源不明的短链接或二维码。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影视项目合作一般需要准备哪些资料？</button>
+          <div class="faq-panel"><p>需要提供项目简介、主创团队履历、预算区间与发行预期。品牌合作还需补充投放目标、素材使用范围与时间节点，资料齐全后评估周期通常为两周。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新人创作者如何向九一传媒投稿提案？</button>
+          <div class="faq-panel"><p>可通过官方入口的创作者通道提交长片或短片提案，也可以参加每年度的青年导演扶持计划。评审每季度集中进行一次，入选项目会安排策划与制片团队跟进开发。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片单中的作品在哪里可以观看？</button>
+          <div class="faq-panel"><p>进入官方入口后查看作品详情页，发行信息会标注播出平台、上线时间与适用地区。尚在筹备或待播出的项目，会标注预估档期并支持预约提醒。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <p class="footer-logo">九一传媒</p>
+      <p class="footer-desc">九一传媒影视传媒官网入口官方信息发布页，提供影视制作、内容发行、短视频孵化与品牌营销的对接通道。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <nav class="footer-nav" aria-label="页脚导航">
+        <a href="#about">关于九一传媒</a>
+        <a href="#business">业务板块</a>
+        <a href="#works">精选片单</a>
+        <a href="#news">最新动态</a>
+        <a href="#entry">官方入口指引</a>
+        <a href="#faq">常见问题</a>
+      </nav>
+    </div>
+    <div class="footer-contact">
+      <h3>联系方式</h3>
+      <p>制作基地：成都 · 杭州 · 横店</p>
+      <p>商务合作：<a href="mailto:biz@jiuyi-media.example">biz@jiuyi-media.example</a></p>
+      <p>工作时间：周一至周五 9:30–18:30</p>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">© 2026 九一传媒 版权所有 · 本页为九一传媒影视传媒官网入口的官方信息发布页面</div>
+</footer>
+
+<button class="to-top" type="button" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+document.documentElement.classList.add('js');
+
+(function () {
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('primary-nav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function () {
+      var open = nav.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = open ? '收起' : '菜单';
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A' && window.innerWidth < 768) {
+        nav.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.textContent = '菜单';
+      }
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+        nav.classList.remove('is-open');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.textContent = '菜单';
+        toggle.focus();
+      }
+    });
+  }
+
+  /* 作品标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var workCards = document.querySelectorAll('.work-card');
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      filterBtns.forEach(function (b) {
+        b.classList.remove('is-active');
+        b.setAttribute('aria-selected', 'false');
+      });
+      btn.classList.add('is-active');
+      btn.setAttribute('aria-selected', 'true');
+      var f = btn.getAttribute('data-filter');
+      workCards.forEach(function (card) {
+        var show = (f === 'all') || (card.getAttribute('data-tag') === f);
+        card.hidden = !show;
+        if (show) {
+          card.classList.remove('fade-in');
+          void card.offsetWidth;
+          card.classList.add('fade-in');
+        }
+      });
+    });
+  });
+
+  /* 点赞计数 */
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var liked = btn.classList.toggle('is-liked');
+      btn.setAttribute('aria-pressed', String(liked));
+      var counter = btn.querySelector('.like-count');
+      var current = parseInt(counter.textContent, 10) || 0;
+      counter.textContent = liked ? current + 1 : Math.max(0, current - 1);
+    });
+  });
+
+  /* 动态搜索过滤 */
+  var search = document.getElementById('newsSearch');
+  var items = document.querySelectorAll('.news-item');
+  var emptyTip = document.getElementById('newsEmpty');
+  if (search) {
+    search.addEventListener('input', function () {
+      var q = search.value.trim().toLowerCase();
+      var visible = 0;
+      items.forEach(function (item) {
+        var text = item.textContent.toLowerCase();
+        var hit = !q || text.indexOf(q) !== -1;
+        item.hidden = !hit;
+        if (hit) visible++;
+      });
+      emptyTip.hidden = visible > 0;
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function (q) {
+    var panel = q.nextElementSibling;
+    q.addEventListener('click', function () {
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      if (expanded) {
+        q.setAttribute('aria-expanded', 'false');
+        panel.style.maxHeight = '0px';
+      } else {
+        q.setAttribute('aria-expanded', 'true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* Toast 提示 */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function () {
+      var url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          showToast('官方入口链接已复制到剪贴板');
+        }).catch(function () {
+          showToast('链接已生成，请手动复制地址栏地址');
+        });
+      } else {
+        showToast('当前浏览器不支持自动复制，请手动复制地址栏地址');
+      }
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 480) {
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 区块淡入 */
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach(function (el) {
+      io.observe(el);
+    });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) {
+      el.classList.add('in');
+    });
+  }
+})();
+</script>
+</body>
+</html>
